@@ -35,14 +35,14 @@ In einem Satz: **vor dem Löschen sehen, was verschwindet — nach dem Löschen 
 
 ## Funktionen
 
-### 🆓 Dauerhaft kostenlos
+### 🆓 Kostenlos
 
 | Funktion | Was sie tut |
 |---|---|
 | Vorschau | Gefundene Seiten, Verlaufseinträge, Cookies, Datentypen und Aufbewahrung vor jedem manuellen Lauf |
 | Gezielter Modus | Löscht nur die Domains Ihrer Reinigungsliste. Unbegrenzt viele Einträge |
-| Acht Datentypen | Verlauf, Cache, Cookies, Downloadverlauf, Formulardaten, lokaler Speicher, IndexedDB, Service Worker — je ein eigener Schalter |
-| Aufbewahrung | Letzten Tag / 3 Tage / 7 Tage / 30 Tage behalten oder alles |
+| Datentypen | Im gezielten Modus: Verlauf, Cache, Cookies, lokaler Speicher, IndexedDB und Service Worker. Downloadverlauf und Formulardaten sind im Vollmodus verfügbar. Je ein eigener Schalter |
+| Zeitraum | Nur den letzten Tag / 3 / 7 / 30 Tage oder alles löschen. Gilt für Verlauf, Downloads und Formulardaten; Cache, Cookies und Website-Speicher werden für die passenden Seiten komplett entfernt, Verlauf pro Seite URL für URL |
 | Fünf Auslöser | Beim Start, beim Schließen, alle N Minuten, täglich zu fester Zeit, nach N Minuten Inaktivität |
 | Umfang pro Auslöser | z. B. alle paar Stunden Verlauf + Cache, beim Schließen ein gründlicher Lauf inklusive Cookies |
 | Tastenkombinationen | `Alt+Shift+C` jetzt reinigen · `Alt+Shift+X` reinigen und alle Tabs und Fenster schließen |

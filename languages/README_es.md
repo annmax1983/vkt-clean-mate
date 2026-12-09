@@ -35,14 +35,14 @@ En una frase: **ver qué se borra antes de borrar, y saber después en qué se f
 
 ## Funciones
 
-### 🆓 Gratis para siempre
+### 🆓 Gratis
 
 | Función | Qué hace |
 |---|---|
 | Vista previa | Sitios encontrados, entradas de historial, cookies, tipos de datos y conservación antes de borrar nada |
 | Modo dirigido | Limpia solo los dominios de tu lista de limpieza. Entradas ilimitadas |
-| Ocho tipos de datos | Historial, caché, cookies, historial de descargas, datos de formularios, almacenamiento local, IndexedDB y service workers, cada uno con su interruptor |
-| Conservación | Mantener el último día / 3 días / 7 días / 30 días, o todo |
+| Tipos de datos | En modo dirigido: historial, caché, cookies, almacenamiento local, IndexedDB y service workers. El historial de descargas y los datos de formularios están disponibles en modo completo. Cada uno con su interruptor |
+| Período | Borrar solo el último día / 3 / 7 / 30 días, o todo. Se aplica al historial, las descargas y los datos de formularios; la caché, las cookies y el almacenamiento se eliminan por completo para los sitios coincidentes, y el historial por sitio URL por URL |
 | Cinco disparadores | Al arrancar, al cerrar el navegador, cada N minutos, a diario a una hora fija, tras N minutos inactivo |
 | Alcance por disparador | Por ejemplo, historial + caché cada pocas horas y una limpieza profunda con cookies al cerrar |
 | Atajos | `Alt+Shift+C` limpiar ahora · `Alt+Shift+X` limpiar y cerrar todas las pestañas y ventanas |

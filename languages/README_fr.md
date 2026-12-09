@@ -35,14 +35,14 @@ En une phrase : **voir ce qui part avant de supprimer, et savoir ensuite où est
 
 ## Fonctionnalités
 
-### 🆓 Gratuit, pour toujours
+### 🆓 Gratuit
 
 | Fonction | Ce qu’elle fait |
 |---|---|
 | Aperçu | Sites trouvés, entrées d’historique, cookies, types de données et conservation avant toute suppression |
 | Mode ciblé | Ne nettoie que les domaines de votre liste de nettoyage. Entrées illimitées |
-| Huit types de données | Historique, cache, cookies, historique des téléchargements, données de formulaires, stockage local, IndexedDB et service workers, chacun avec son interrupteur |
-| Conservation | Garder le dernier jour / 3 jours / 7 jours / 30 jours, ou tout |
+| Types de données | En mode ciblé : historique, cache, cookies, stockage local, IndexedDB et service workers. L'historique des téléchargements et les données de formulaires sont disponibles en mode complet. Chacun avec son interrupteur |
+| Période | Effacer seulement le dernier jour / 3 / 7 / 30 jours, ou tout. S'applique à l'historique, aux téléchargements et aux données de formulaire ; le cache, les cookies et le stockage sont supprimés en entier pour les sites concernés, et l'historique par site URL par URL |
 | Cinq déclencheurs | Au démarrage, à la fermeture, toutes les N minutes, chaque jour à une heure fixe, après N minutes d’inactivité |
 | Portée par déclencheur | Par exemple historique + cache toutes les quelques heures, nettoyage profond avec cookies à la fermeture |
 | Raccourcis | `Alt+Shift+C` nettoyer maintenant · `Alt+Shift+X` nettoyer puis fermer tous les onglets et fenêtres |
